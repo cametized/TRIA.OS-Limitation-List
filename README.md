@@ -2,5 +2,3 @@
 
 ## Information
 fuck you
-
-<hr>
