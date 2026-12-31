@@ -1,2 +1,6 @@
-# TRIA.OS-Limitation-List
-a list of the weird and non-disclosed limitations with tria.os verification or assets
+<h1 align="center">bla hblah</h1>
+
+## Information
+fuck you
+
+<hr>
